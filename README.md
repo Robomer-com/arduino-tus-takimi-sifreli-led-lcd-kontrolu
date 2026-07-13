@@ -27,9 +27,22 @@ Doğru şifre girildiğinde LED yanar ve LCD ekranda başarılı giriş mesajı 
 
 ## Gerekli Malzemeler
 
-| Malzeme | Adet | Açıklama | Link |
-|---|---:|---|---|
-| Arduino UNO R3 Klon | 1 | Ana kontrol kartı | [Ürün](https://robomer.com/arduino-uno-r3-klon-usb-kablo-hediyeli-usb-chip-ch340) |
+## Gerekli Malzemeler
+
+
+| Malzeme | Adet | Açıklama | Ürün Linki | Blog Linki |
+|---|---:|---|---|---|
+| Arduino UNO R3 Klon | 1 | Ana kontrol kartı | [Ürün](https://robomer.com/arduino-uno-r3-klon-usb-kablo-hediyeli-usb-chip-ch340) | [Arduino UNO R3 Klon Nedir?](https://robomer.com/blog/arduino-uno-r3-nedir) |
+| 4x4 Membran Tuş Takımı | 1 | Şifre girişi için kullanılır | [Ürün](https://robomer.com/membran-tus-takimi-4x4-16-tuslu) | [4x4 Membran Tuş Takımı Nedir?](https://robomer.com/blog/4x4-membran-tus-takimi-nedir-arduino-ile-keypad-kullanimi) |
+| LED | 1 | Doğru kart okutulduğunda yanar | [Ürün](https://robomer.com/5mm-kirmizi-led-10-adet) 
+| 1K Direnç | 1 | LED akımını sınırlandırır | [Ürün](https://robomer.com/1-4w-1k-direnc-paketi---10-adet) 
+| Breadboard | 1 | Devreyi lehim yapmadan kurmak için kullanılır | [Ürün](https://robomer.com/orta-boy-breadboard-400-pin) 
+| Jumper Kablo | Birkaç adet | Arduino, RC522 modül, LED ve breadboard bağlantıları için kullanılır | [Ürün](https://robomer.com/40-adet-erkek-disi-jumper-kablo-20cm) 
+
+
+
+
+
 | 4x4 Membran Tuş Takımı | 1 | Şifre girişi için kullanılır | [Blog](https://robomer.com/blog/4x4-membran-tus-takimi-nedir-arduino-ile-keypad-kullanimi) |
 | I2C 16x2 LCD Ekran | 1 | Sistem mesajlarını gösterir | [Blog](https://robomer.com/blog/i2c-16x2-lcd-ekran-nedir-arduino-ile-i2c-lcd-ekran-kullanimi) |
 | LED | 1 | Doğru şifre göstergesi | [Ürün](https://robomer.com/5mm-kirmizi-led-10-adet) |
@@ -136,7 +149,7 @@ Adres bulmak için `examples/i2c_scanner/i2c_scanner.ino` dosyasını kullanabil
 
 ## Blog ve GitHub
 
-- Blog: [https://robomer.com/blog/arduino-ile-tus-takimi-sifreli-led-ve-lcd-kontrolu](https://robomer.com/blog/arduino-ile-tus-takimi-sifreli-led-ve-lcd-kontrolu)
+- Blog: [https://robomer.com/blog/arduino-ile-tus-takimi-sifreli-led-ve-lcd-kontrolu](https://robomer.com/blog/arduino-ile-tus-takimi-sifreli-led-lcd-kontrolu)
 - GitHub: [https://github.com/Robomer-com/arduino-tus-takimi-sifreli-led-lcd-kontrolu](https://github.com/Robomer-com/arduino-tus-takimi-sifreli-led-lcd-kontrolu)
 
 ---
